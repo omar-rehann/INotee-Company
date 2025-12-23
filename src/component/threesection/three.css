@@ -1,0 +1,57 @@
+.frist {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f9fa;
+}
+
+.frist .left .info {
+    margin-bottom: 10px;
+}
+
+.frist .flex .frist,
+.frist .flex .second {
+    display: flex;
+}
+
+.frist .flex .frist .icon,
+.frist .flex .second .icon {
+    margin-right: 10px;
+}
+
+.frist .flex .frist .icon i,
+.frist .flex .second .icon i {
+    font-size: 24px;
+    color: orangered;
+}
+
+.frist .right .image {
+    position: relative;
+    margin: 0px 20px;
+}
+
+.frist .right .image img.background {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+@media (max-width:767px) {
+    .frist {
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .frist .right {
+        margin: 10px auto;
+        text-align: center;
+    }
+    .frist .right .image img {
+        width: 80%;
+    }
+}

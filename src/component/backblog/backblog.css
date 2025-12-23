@@ -1,0 +1,29 @@
+.backblog {
+    background-image: url("../../img/joinphoto.png");
+    background-size: cover;
+    height: 60vh;
+    position: relative;
+    z-index: 2;
+}
+
+.backblog::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 60vh;
+    background-color: rgb(0, 0, 0, 50%);
+    z-index: -1;
+}
+
+.backblog .continerr {
+    background-color: rgb(0, 0, 0, 30%);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    width: 90%;
+    color: white;
+}

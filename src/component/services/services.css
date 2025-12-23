@@ -1,0 +1,139 @@
+/* Container */
+
+.services .continer {
+    text-align: center;
+    margin: 60px 0;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+
+/* Titles */
+
+.services .continer h4:first-child {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+    color: #666;
+    letter-spacing: 1px;
+}
+
+.services .continer h4:last-child {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #111;
+    margin: 0;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.services .continer h4:last-child:hover {
+    color: #007bff;
+    transform: translateY(-6px);
+}
+
+
+/* Cards Grid */
+
+.services .content .photos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 10px 10px;
+}
+
+
+/* Single Card */
+
+.services .content .photos .services_card {
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    position: relative;
+    width: 400px;
+}
+
+.services .content .photos .services_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Image */
+
+.services .content .photos .services_card .image {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.services .content .photos .services_card .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    border-radius: 10px;
+}
+
+.services .content .photos .services_card:hover .image img {
+    transform: scale(1.08);
+}
+
+
+/* Overlay Text (Centered on Image) */
+
+.services .content .photos .services_card .image .text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.65);
+    padding: 20px;
+    border-radius: 12px;
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    color: white;
+}
+
+.services .content .photos .services_card .image .text h5,
+.services .content .photos .services_card .image .text p {
+    color: white;
+}
+
+.services .content .photos .services_card:hover .image .text {
+    opacity: 1;
+}
+
+
+/* Responsive */
+
+@media (max-width: 992px) {
+    .services .continer h4:last-child {
+        font-size: 2.1rem;
+    }
+    .services .content .photos {
+        gap: 30px;
+    }
+}
+
+@media (max-width:992px) {
+    .services .continer {
+        margin: 40px 0;
+    }
+    .services .continer h4:last-child {
+        font-size: 1.8rem;
+    }
+    .services .content .photos .services_card .image {
+        height: 220px;
+    }
+    .services .content .photos .services_card {
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+        position: relative;
+        width: 100%;
+    }
+}

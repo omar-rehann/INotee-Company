@@ -1,0 +1,186 @@
+.vison {
+    padding: 10px;
+}
+
+.vison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 10px;
+    align-items: center;
+    margin-top: 20px;
+    color: black;
+}
+
+.vison .left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.vison .info h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 8px;
+}
+
+.vison .info span {
+    display: inline-block;
+    color: #3b82f6;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.vison .info p {
+    color: black;
+    line-height: 1.8;
+    max-width: 520px;
+}
+
+.four_text {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.four_text p {
+    color: black;
+    line-height: 1.9;
+    font-size: 15px;
+    position: relative;
+    padding-left: 18px;
+}
+
+.four_text p::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 12px;
+    width: 6px;
+    height: 6px;
+    background: #3b82f6;
+    border-radius: 50%;
+}
+
+
+/* ========== RIGHT SIDE ========== */
+
+.vison .right {
+    display: flex;
+    justify-content: center;
+}
+
+.vison .image {
+    position: relative;
+    width: 80%;
+}
+
+.vison .image img:first-child {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.vison .image img:last-child {
+    position: absolute;
+    width: 180px;
+    top: -40px;
+    right: -40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    transition: transform 0.5s ease;
+}
+
+.vison .image:hover img:last-child {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.vison .box {
+    position: absolute;
+    bottom: -30px;
+    left: -30px;
+    background: #2563eb;
+    color: #fff;
+    padding: 20px 24px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 25px 50px rgba(37, 99, 235, 0.4);
+    transition: transform 0.5s ease;
+}
+
+.vison .image:hover .box {
+    transform: translateY(-8px);
+}
+
+.vison .box h4 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.vison .box h5 {
+    font-size: 13px;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 768px) {
+    .vison .image {
+        width: 90%;
+    }
+    .vison .image img:last-child {
+        width: 140px;
+        top: -30px;
+        right: -20px;
+    }
+    .vison .box {
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: -40px;
+    }
+}
+
+
+/* ========== EXPERIENCE BOX ========== */
+
+.vison .box {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2563eb;
+    color: #fff;
+    padding: 18px 22px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.4);
+}
+
+.vison .box h4 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.vison .box h5 {
+    font-size: 13px;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 992px) {
+    .vison {
+        grid-template-columns: 1fr;
+    }
+    .vison .right {
+        margin-top: 40px;
+    }
+    .vison .image {
+        justify-content: center;
+    }
+}

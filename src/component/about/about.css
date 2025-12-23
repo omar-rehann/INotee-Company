@@ -1,0 +1,53 @@
+.about {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f9fa;
+}
+
+.about .left .info {
+    margin-bottom: 10px;
+}
+
+.about .flex .frist,
+.about .flex .second {
+    display: flex;
+}
+
+.about .flex .frist .icon,
+.about .flex .second .icon {
+    margin-right: 10px;
+}
+
+.about .flex .frist .icon i,
+.about .flex .second .icon i {
+    font-size: 24px;
+    color: orangered;
+}
+
+.about .right .image {
+    position: relative;
+}
+
+.about .right .image img.background {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+@media (max-width:767px) {
+    .about {
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .about .right {
+        margin: 10px auto;
+        text-align: center;
+    }
+}

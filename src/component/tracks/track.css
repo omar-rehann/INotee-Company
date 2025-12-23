@@ -1,0 +1,66 @@
+.track {
+    background: #f5f5f5;
+    padding: 80px 20px;
+}
+
+.track .continer {
+    max-width: 900px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.track .continer h3 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.track .continer p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.track .content {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.track .tracks {
+    background: #fff;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.track .tracks:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.15);
+}
+
+.track .image {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.track .image img {
+    width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.text h5 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #111;
+    text-align: center;
+}
+
+.text p {
+    font-size: 14px;
+    color: #777;
+    text-align: center;
+}
