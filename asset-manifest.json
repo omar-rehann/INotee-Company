@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/INotee-Company/static/css/main.06cbb1ac.css",
+    "main.js": "/INotee-Company/static/js/main.60fb480d.js",
+    "static/media/vision-2.png": "/INotee-Company/static/media/vision-2.1f0b0cde201adb710cca.png",
+    "static/media/joinphoto.png": "/INotee-Company/static/media/joinphoto.9430801d5737043fd10a.png",
+    "static/media/hero-img.png": "/INotee-Company/static/media/hero-img.3e807c5c06ecfddf30d0.png",
+    "static/media/vision-1.png": "/INotee-Company/static/media/vision-1.1c2226fbedced559f9cc.png",
+    "static/media/about-img (1).png": "/INotee-Company/static/media/about-img (1).c169fd9f27e7391e380b.png",
+    "static/media/gallery-05.jpg": "/INotee-Company/static/media/gallery-05.c2fe1a3a55b828c3d019.jpg",
+    "static/media/gallery-04 (1).png": "/INotee-Company/static/media/gallery-04 (1).d297ee93a8e418e01eba.png",
+    "static/media/our-work.png": "/INotee-Company/static/media/our-work.62d06fe069fd110ab604.png",
+    "static/media/gallery-03.jpg": "/INotee-Company/static/media/gallery-03.441d2724508818362ba6.jpg",
+    "static/media/avatar-05.png": "/INotee-Company/static/media/avatar-05.623ad256d00afefa95b1.png",
+    "static/media/blog_3.jpg": "/INotee-Company/static/media/blog_3.283f927dbd543b08a4a4.jpg",
+    "static/media/avatar-06.png": "/INotee-Company/static/media/avatar-06.6fb74fa5aafaa2d3651b.png",
+    "static/media/blog_1.jpg": "/INotee-Company/static/media/blog_1.6d66337d6a6acdadbc13.jpg",
+    "static/media/avatar-04.png": "/INotee-Company/static/media/avatar-04.5cde1a1b7dffd9b9f83a.png",
+    "static/media/blog_2.jpg": "/INotee-Company/static/media/blog_2.438252e1283af3c412e1.jpg",
+    "static/media/gallery-06 (1).png": "/INotee-Company/static/media/gallery-06 (1).77bfa89ccac1791b9678.png",
+    "static/media/avatar-03.png": "/INotee-Company/static/media/avatar-03.9bcc1e0b675edf836ed9.png",
+    "static/media/gallery-02.png": "/INotee-Company/static/media/gallery-02.773d6af27c50bea44d8d.png",
+    "static/media/avatar-02.png": "/INotee-Company/static/media/avatar-02.cc9c983a8f12aab07b5f.png",
+    "static/media/gallery-01.png": "/INotee-Company/static/media/gallery-01.98fee987cb7cb5221b1b.png",
+    "static/media/p-5 (3).jpg": "/INotee-Company/static/media/p-5 (3).17a31ecaa1a788150e1b.jpg",
+    "static/media/p-3.jpg": "/INotee-Company/static/media/p-3.72137eb3bff632b9ea0a.jpg",
+    "static/media/logo.jpg": "/INotee-Company/static/media/logo.c86cad2cfa129d72300d.jpg",
+    "index.html": "/INotee-Company/index.html",
+    "main.06cbb1ac.css.map": "/INotee-Company/static/css/main.06cbb1ac.css.map",
+    "main.60fb480d.js.map": "/INotee-Company/static/js/main.60fb480d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.06cbb1ac.css",
+    "static/js/main.60fb480d.js"
+  ]
+}
