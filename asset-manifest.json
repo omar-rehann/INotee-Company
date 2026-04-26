@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/INotee-Company/static/css/main.06cbb1ac.css",
+    "main.css": "/INotee-Company/static/css/main.a3fd6d0d.css",
     "main.js": "/INotee-Company/static/js/main.60fb480d.js",
     "static/media/vision-2.png": "/INotee-Company/static/media/vision-2.1f0b0cde201adb710cca.png",
     "static/media/joinphoto.png": "/INotee-Company/static/media/joinphoto.9430801d5737043fd10a.png",
@@ -26,11 +26,11 @@
     "static/media/p-3.jpg": "/INotee-Company/static/media/p-3.72137eb3bff632b9ea0a.jpg",
     "static/media/logo.jpg": "/INotee-Company/static/media/logo.c86cad2cfa129d72300d.jpg",
     "index.html": "/INotee-Company/index.html",
-    "main.06cbb1ac.css.map": "/INotee-Company/static/css/main.06cbb1ac.css.map",
+    "main.a3fd6d0d.css.map": "/INotee-Company/static/css/main.a3fd6d0d.css.map",
     "main.60fb480d.js.map": "/INotee-Company/static/js/main.60fb480d.js.map"
   },
   "entrypoints": [
-    "static/css/main.06cbb1ac.css",
+    "static/css/main.a3fd6d0d.css",
     "static/js/main.60fb480d.js"
   ]
 }
